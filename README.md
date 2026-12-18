@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Amrutha 👋
 
-<!--
-**amruthaanil05/amruthaanil05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student | BCA Graduate | Advanced Diploma in Information Security
 
-Here are some ideas to get you started:
+## About me
+- 🎓 Pursuing an Advanced Diploma in Information Security
+- 🔍 Interested in: network security, web app security, ethical hacking, blue team
+- 🌱 Currently learning: Linux, Networking, Nmap, Wireshark, Burp Suite, Python
+- 📍 Kerala, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Haven](https://github.com/amruthaanil05/Haven)
+- [Classy](https://github.com/amruthaanil05/Classy)
